@@ -11,6 +11,7 @@ import logoReact from '../images/technology/react.svg'
 import logoTypescript  from '../images/technology/typescript.svg'
 import logoUbuntu from '../images/technology/ubuntu.svg'
 import logoVscode from '../images/technology/vscode.svg'
+import logoRails from '../images/technology/ruby-on-rails-icon.svg'
 
 
 export default function Technology() {
@@ -24,7 +25,7 @@ export default function Technology() {
                         <div className='content'>
                         <div className='row-1'>
                             <div className='seperate'><p>
-                                <i>Technology utilised over the Past 12 Months</i>   
+                                <i>Technology utilised </i>   
                                 </p>
                             </div>
                             <div className='image-row'>
@@ -42,6 +43,9 @@ export default function Technology() {
                             </div>
                             <div className='image'>
                                 <img src={`${logoNodejs}`} alt='nodejs' />
+                            </div>
+                            <div className='image'>
+                                <img src={`${logoRails}`} alt='Ruby on Rails' />
                             </div>
                             <div className='image'>
                                 <img src={`${logoPostgres}`} alt='postgres' />
@@ -72,7 +76,7 @@ export default function Technology() {
                                 In any place I work or situation I’m in, I strive for inclusivity and diversity.</p>
 
                             <p>Originally from the West of Ireland, I am now a New Zealand citizen. I earned a BSc in Web Development from the Institute of Technology, Sligo, Ireland.
-                                I am fascinated by technical challenges, learning new technologies, and problem-solving. I am applying for the role of Web Developer. </p><br />
+                                I am fascinated by technical challenges, learning new technologies, and problem-solving. I am applying for the role of Web Developer or Software Engineering. </p><br />
                             </div>
                             
                             <div className='row-3'>

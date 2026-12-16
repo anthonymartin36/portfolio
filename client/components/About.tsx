@@ -10,7 +10,7 @@ const About = () => {
                 <div className='col-2'>
                     <h2>About</h2>
                     <span className='line'></span>
-                    <p>I am a qualified Software Developer, working in the Wellington Region, in New Zealand. </p>
+                    <p>I am a qualified Software Developer.</p>
                     <p>Following 4 years in Banking I choose to transition to be a Software Developer, this site is to showcase my skills and abilities. </p>
                 </div>
                 <div className='image' >
